@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# Environment variables
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ChromaDB (vector store — gros fichiers générés)
+chroma_db/
+
+# Poetry lock (optionnel — décommenter si souhaité)
+# poetry.lock
+
+# Docker
+*.log
+
+# Zencoder / Zenflow (outils internes)
+.zencoder/
+.zenflow/
